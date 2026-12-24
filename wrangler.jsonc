@@ -1,0 +1,14 @@
+{
+  // Cloudflare Workers Static Assets configuration for `npx wrangler deploy`
+  "name": "hokkaido-bear-nav",
+  "compatibility_date": "2026-12-24",
+  "assets": {
+    "directory": "./dist"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}

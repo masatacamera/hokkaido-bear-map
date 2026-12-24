@@ -1,0 +1,11 @@
+{
+  "name": "ヒグマ接近ナビ 北海道",
+  "short_name": "ヒグマナビ",
+  "description": "北海道のヒグマ出没情報を過去5年分マップ表示し、接近時に女性音声で注意喚起するアプリ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1713",
+  "theme_color": "#16241d",
+  "orientation": "portrait-primary",
+  "lang": "ja"
+}
