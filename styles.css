@@ -35,11 +35,14 @@ body {
 .app-shell {
   position: relative;
   width: 100%;
+  height: 100%;
+  height: 100vh;
   height: 100dvh;
   overflow: hidden;
 }
 
 .map-canvas {
+  position: relative;
   width: 100%;
   height: 100%;
   z-index: 1;
@@ -225,16 +228,16 @@ body {
 .map-fabs {
   position: fixed;
   right: 12px;
-  bottom: 266px;
-  z-index: 480;
+  bottom: calc(min(44dvh, 330px) + 12px);
+  z-index: 540;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   transition: bottom 0.25s ease;
 }
 
 .app-shell.sheet-collapsed .map-fabs {
-  bottom: 108px;
+  bottom: 98px;
 }
 
 .fab {
@@ -286,8 +289,8 @@ body {
 .distance-pill {
   position: fixed;
   left: 12px;
-  bottom: 266px;
-  z-index: 480;
+  bottom: calc(min(44dvh, 330px) + 12px);
+  z-index: 540;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -303,7 +306,7 @@ body {
 }
 
 .app-shell.sheet-collapsed .distance-pill {
-  bottom: 108px;
+  bottom: 98px;
 }
 
 #distanceLabel {
@@ -333,7 +336,8 @@ body {
   border-radius: 22px 22px 0 0;
   box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.45);
   padding-bottom: max(10px, env(safe-area-inset-bottom));
-  max-height: 62dvh;
+  max-height: 44dvh;
+  max-height: min(44dvh, 330px);
   display: flex;
   flex-direction: column;
   transition: transform 0.25s ease;
@@ -385,10 +389,11 @@ body {
 }
 
 .sheet-content {
-  padding: 12px 14px 6px;
+  padding: 12px 14px 8px;
   overflow-y: auto;
-  min-height: 170px;
-  max-height: 42dvh;
+  -webkit-overflow-scrolling: touch;
+  flex: 1;
+  min-height: 0;
 }
 
 .tab-pane {

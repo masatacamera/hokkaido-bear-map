@@ -710,6 +710,10 @@ function bindEvents() {
 }
 
 // 初期化
+// スマホ幅では初期状態で下部シートを折りたたみ、地図とボタン類を広く表示する
+if (window.innerWidth < 768) {
+  els.appShell.classList.add('sheet-collapsed');
+}
 populateSelects();
 bindEvents();
 reloadAllData();
