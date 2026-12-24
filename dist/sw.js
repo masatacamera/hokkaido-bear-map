@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hokkaido-bear-nav-v2';
+const CACHE_NAME = 'hokkaido-bear-nav-v3';
 const ASSETS = [
   './',
   './index.html',

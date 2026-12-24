@@ -49,6 +49,8 @@ const els = {
   statTrace: document.getElementById('statTrace'),
   statDamage: document.getElementById('statDamage'),
   quickRadiusText: document.getElementById('quickRadiusText'),
+  lastUpdatedLabel: document.getElementById('lastUpdatedLabel'),
+  sourceStatusList: document.getElementById('sourceStatusList'),
   sightingsList: document.getElementById('sightingsList'),
   voiceEnabledToggle: document.getElementById('voiceEnabledToggle'),
   radiusSelect: document.getElementById('radiusSelect'),
@@ -147,16 +149,39 @@ function saveUserReport(report) {
 async function loadCollectedOpenData() {
   try {
     const res = await fetch('./data/collected-bears.json', { cache: 'no-store' });
-    if (!res.ok) return [];
+    if (!res.ok) return { sightings: [], sources: [], updatedAt: null };
     const json = await res.json();
-    return Array.isArray(json.sightings) ? json.sightings : [];
+    return {
+      sightings: Array.isArray(json.sightings) ? json.sightings : [],
+      sources: Array.isArray(json.sources) ? json.sources : [],
+      updatedAt: json.updatedAt || null
+    };
   } catch {
-    return [];
+    return { sightings: [], sources: [], updatedAt: null };
+  }
+}
+
+function renderSourceStatus(sources, updatedAt) {
+  if (els.lastUpdatedLabel) {
+    els.lastUpdatedLabel.textContent = updatedAt
+      ? `最終更新: ${formatDateJa(updatedAt)}`
+      : '未収集（定期実行待機中）';
+  }
+  if (!els.sourceStatusList) return;
+  els.sourceStatusList.innerHTML = '';
+  const list = sources.length > 0 ? sources : [];
+  for (const s of list) {
+    const li = document.createElement('li');
+    li.className = 'source-status-item';
+    const cls = s.status === 'ok' ? 'ok' : s.status === 'error' ? 'error' : 'pending';
+    const label = s.status === 'ok' ? `${s.count}件` : s.status === 'error' ? 'スキップ' : '待機中';
+    li.innerHTML = `<span>${s.name}</span><span class="source-pill ${cls}">${label}</span>`;
+    els.sourceStatusList.appendChild(li);
   }
 }
 
 async function reloadAllData({ notify = false } = {}) {
-  const collected = await loadCollectedOpenData();
+  const { sightings: collected, sources, updatedAt } = await loadCollectedOpenData();
   const userReports = loadUserReports();
   const merged = new Map();
 
@@ -168,6 +193,7 @@ async function reloadAllData({ notify = false } = {}) {
     (a, b) => new Date(b.date) - new Date(a.date)
   );
 
+  renderSourceStatus(sources, updatedAt);
   els.liveBadge.textContent = collected.length > 0 ? '● 実データ連携中' : '● 監視中';
   applyFilters();
   if (notify) {

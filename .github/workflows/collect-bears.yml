@@ -1,0 +1,37 @@
+name: Collect Hokkaido Bear Sightings
+
+on:
+  schedule:
+    # 6時間ごと（UTC 0, 6, 12, 18時 = JST 9, 15, 21, 3時）
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Collect multi-source bear sightings
+        run: node scripts/collect-hokkaido-bears.mjs
+
+      - name: Commit and push if updated
+        run: |
+          if git diff --quiet data/collected-bears.json dist/data/collected-bears.json; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/collected-bears.json dist/data/collected-bears.json
+          git commit -m "chore: update collected Hokkaido bear sightings"
+          git push

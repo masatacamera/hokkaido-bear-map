@@ -1,0 +1,44 @@
+{
+  "description": "北海道ヒグマ出没情報 マルチソース収集設定",
+  "retentionYears": 5,
+  "ckanSources": [
+    {
+      "id": "sapporo-ckan",
+      "name": "札幌市オープンデータ (CKAN)",
+      "endpoint": "https://ckan.pf-sapporo.jp/api/3/action/package_search?q=%E3%83%92%E3%82%B0%E3%83%9E&rows=20",
+      "defaultArea": "石狩・札幌",
+      "defaultMunicipality": "札幌市",
+      "enabled": true
+    },
+    {
+      "id": "hokkaido-opendata",
+      "name": "北海道オープンデータポータル (各市町村)",
+      "endpoint": "https://www.harp.lg.jp/opendata/api/3/action/package_search?q=%E3%83%92%E3%82%B0%E3%83%9E&rows=20",
+      "defaultArea": "石狩・札幌",
+      "defaultMunicipality": "北海道",
+      "enabled": true
+    }
+  ],
+  "rssSources": [
+    {
+      "id": "hokkaido-police-news",
+      "name": "北海道警察・ほくとくん関連（RSS監視）",
+      "url": "https://news.google.com/rss/search?q=%28%E5%8C%97%E6%B5%B7%E9%81%93%E8%AD%A6%E5%AF%9F+OR+%E3%81%BB%E3%81%8F%E3%81%A8%E3%81%8F%E3%82%93%29+%28%E3%83%92%E3%82%B0%E3%83%9E+OR+%E3%82%AF%E3%83%9E%29+%E5%87%BA%E6%B2%A1&hl=ja&gl=JP&ceid=JP:ja",
+      "sourceLabel": "北海道警察関連ニュース (RSS)",
+      "enabled": true
+    },
+    {
+      "id": "hokkaido-municipalities-news",
+      "name": "北海道内市町村 ヒグマ出没報道（RSS監視）",
+      "url": "https://news.google.com/rss/search?q=%E5%8C%97%E6%B5%B7%E9%81%93+%28%E3%83%92%E3%82%B0%E3%83%9E+OR+%E7%86%8A%29+%28%E7%9B%AE%E6%92%83+OR+%E5%87%BA%E6%B2%A1%29&hl=ja&gl=JP&ceid=JP:ja",
+      "sourceLabel": "道内自治体・報道 (RSS)",
+      "enabled": true
+    }
+  ],
+  "referenceLinks": [
+    { "name": "北海道庁 市町村ヒグマ関連情報リンク集", "url": "https://www.pref.hokkaido.lg.jp/ks/skn/higuma/" },
+    { "name": "北海道警察 ほくとくん防犯メール", "url": "https://www.pref.hokkaido.lg.jp/police/seian/hokutokun-mail/index.html" },
+    { "name": "ひぐまっぷ（道内市町村共有マップ）", "url": "https://higumap.info/" },
+    { "name": "札幌市 ヒグマ出没情報", "url": "https://www.city.sapporo.jp/kurashi/animal/choju/kuma/syutsubotsu/index.html" }
+  ]
+}

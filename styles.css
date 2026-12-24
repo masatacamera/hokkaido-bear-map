@@ -466,6 +466,68 @@ body {
   color: #86efac;
 }
 
+.source-status-box {
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.source-status-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.source-updated {
+  font-size: 10.5px;
+  color: var(--muted);
+}
+
+.source-status-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.source-status-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--text);
+}
+
+.source-pill {
+  flex-shrink: 0;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.source-pill.ok {
+  background: rgba(34, 197, 94, 0.16);
+  color: #86efac;
+}
+
+.source-pill.pending {
+  background: rgba(148, 163, 184, 0.18);
+  color: #cbd5e1;
+}
+
+.source-pill.error {
+  background: rgba(239, 68, 68, 0.18);
+  color: #fca5a5;
+}
+
 /* フォーム */
 .form-group {
   margin-bottom: 12px;

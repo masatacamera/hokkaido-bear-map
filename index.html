@@ -117,9 +117,17 @@
             <button id="testVoiceQuickBtn" class="btn-secondary" type="button">▶ 試聴</button>
           </div>
 
+          <div class="source-status-box">
+            <div class="source-status-head">
+              <span class="row-title">自動収集ソース</span>
+              <span id="lastUpdatedLabel" class="source-updated">未収集（待機中）</span>
+            </div>
+            <ul id="sourceStatusList" class="source-status-list"></ul>
+          </div>
+
           <p class="data-note">
-            ※ 初期データは北海道内実在エリアに基づく過去5年分のデモデータです。
-            <code>scripts/collect-hokkaido-bears.mjs</code> で札幌市等の公開オープンデータを取得・連携できます。
+            ※ 実データ取得前はデモデータ（260件）を表示します。GitHub Actions（6時間ごと）が
+            北海道警察・各市町村の公開情報から <code>data/collected-bears.json</code> を自動更新します。
           </p>
         </div>
 

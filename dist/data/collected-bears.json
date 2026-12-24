@@ -1,0 +1,17 @@
+{
+  "updatedAt": null,
+  "sourceCount": 0,
+  "sources": [
+    { "id": "sapporo-ckan", "name": "札幌市オープンデータ (CKAN)", "type": "open-data", "status": "pending", "count": 0 },
+    { "id": "hokkaido-opendata", "name": "北海道オープンデータポータル (各市町村)", "type": "open-data", "status": "pending", "count": 0 },
+    { "id": "hokkaido-police-news", "name": "北海道警察・ほくとくん関連（RSS監視）", "type": "rss", "status": "pending", "count": 0 },
+    { "id": "hokkaido-municipalities-news", "name": "北海道内市町村 ヒグマ出没報道（RSS監視）", "type": "rss", "status": "pending", "count": 0 }
+  ],
+  "referenceLinks": [
+    { "name": "北海道庁 市町村ヒグマ関連情報リンク集", "url": "https://www.pref.hokkaido.lg.jp/ks/skn/higuma/" },
+    { "name": "北海道警察 ほくとくん防犯メール", "url": "https://www.pref.hokkaido.lg.jp/police/seian/hokutokun-mail/index.html" },
+    { "name": "ひぐまっぷ（道内市町村共有マップ）", "url": "https://higumap.info/" },
+    { "name": "札幌市 ヒグマ出没情報", "url": "https://www.city.sapporo.jp/kurashi/animal/choju/kuma/syutsubotsu/index.html" }
+  ],
+  "sightings": []
+}
