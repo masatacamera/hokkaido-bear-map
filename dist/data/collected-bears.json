@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:57:21.352Z",
+  "updatedAt": "2026-12-25T12:45:25.654Z",
   "sourceCount": 891,
   "sources": [
     {
@@ -109,7 +109,7 @@
       "lng": 141.3545,
       "type": "sighting",
       "count": 1,
-      "description": "過去最多363件から一転し63件へ 2017年度以降で最少のヒグマ出没 昨年度の19頭駆除とエサ回復が要因と分析 札幌市 | 北海道のニュース｜HBC北海道放送 (1ページ) - TBS NEWS DIG",
+      "description": "過去最多363件から一転し63件へ 2017年度以降で最少のヒグマ出没 昨年度の19頭駆除とエサ回復が要因と分析 札幌市 - TBS NEWS DIG",
       "source": "道内自治体・報道 (RSS)",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54RTluRlc0b3FBUjJtNDFLVFFiUkNmV1RPTlpMb05teWMtMEtLcmF2TG9vQW42ZHdLOWFwQ0I5d3BYWUJCVVoxTlJxWGZBSTJfZm1sT2FpWFF0amhBMDV2aU5vclBxdFk?oc=5",
       "isApproximate": true,
@@ -388,18 +388,18 @@
       "isDemo": false
     },
     {
-      "id": "hokkaido-municipalities-news-2026-10-15-小樽市-ヒグマ出没情報_小樽市_-_北海道新",
-      "date": "2026-10-15T07:00:00.000Z",
-      "area": "後志・小樽",
-      "municipality": "小樽市",
-      "location": "小樽市（報道・公式発表）",
-      "lat": 43.1907,
-      "lng": 140.9947,
+      "id": "hokkaido-municipalities-news-2026-10-16-札幌市南区-クマのような動物２頭目撃_車道を横断",
+      "date": "2026-10-16T07:00:00.000Z",
+      "area": "石狩・札幌",
+      "municipality": "札幌市南区",
+      "location": "札幌市南区（報道・公式発表）",
+      "lat": 42.9875,
+      "lng": 141.3531,
       "type": "sighting",
       "count": 1,
-      "description": "ヒグマ出没情報 小樽市 - 北海道新聞デジタル",
+      "description": "クマのような動物２頭目撃 車道を横断し公園へ立ち去る 札幌市南区の豊平川付近…市が注意呼びかける - Yahoo!ニュース",
       "source": "道内自治体・報道 (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hX1k2TUJ1THZYTDdLVEd6VmxGYjZXZE5EbGljbVpVYlNRMnRpWFZwM24zaXhQbXhzLXBoaUZVQWJBTHlIMlFBTmFMcVpROHVvYVlrY0Y2YnE3UQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xOFBzYmx0WFlJck00eWIwam1mOHFWVUFmbXZheldRNlpJVjdidTlRVmVQS1laazVCdmI0ZkszLXlxd3VmWXh2YzNHQ2tTWHNUUktBUlo1T242czRWSWk5aklycDJFT3NlYnFkRmUwbG1qcFh1SklsZlAwZWxSU1U?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
