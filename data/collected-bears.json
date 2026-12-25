@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T12:45:25.654Z",
-  "sourceCount": 891,
+  "updatedAt": "2026-12-25T18:41:31.286Z",
+  "sourceCount": 890,
   "sources": [
     {
       "id": "sapporo-ckan",
@@ -29,7 +29,7 @@
       "name": "北海道内市町村 ヒグマ出没報道（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 30
+      "count": 29
     }
   ],
   "referenceLinks": [
@@ -51,22 +51,6 @@
     }
   ],
   "sightings": [
-    {
-      "id": "hokkaido-municipalities-news-2026-12-18-札幌市南区-北海道の２０２６年を振り返り_各地に",
-      "date": "2026-12-18T09:54:00.000Z",
-      "area": "石狩・札幌",
-      "municipality": "札幌市南区",
-      "location": "札幌市南区（報道・公式発表）",
-      "lat": 42.9875,
-      "lng": 141.3531,
-      "type": "sighting",
-      "count": 1,
-      "description": "北海道の２０２６年を振り返り 各地に出没するクマ 札幌では減少もシカが増加 去年と異なる“特徴” - HTB 北海道テレビ",
-      "source": "道内自治体・報道 (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mR2Y5c1lRQzgzTVBqYmZEcUdCcGU3WFdrTDhfWVVYR1FTalBmNmFwemVSb09hbFI5STdkZHJDeTVVN290UUNuZG54eWsxNkt5NVJ2SF9OTkt6UQ?oc=5",
-      "isApproximate": true,
-      "isDemo": false
-    },
     {
       "id": "hokkaido-municipalities-news-2026-12-09-紋別市-【ヒグマ速報】冬眠前のエサ求めて人里",
       "date": "2026-12-09T08:00:00.000Z",
