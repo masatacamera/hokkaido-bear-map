@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T18:40:06.814Z",
-  "sourceCount": 891,
+  "updatedAt": "2026-12-25T00:50:20.164Z",
+  "sourceCount": 892,
   "sources": [
     {
       "id": "sapporo-ckan",
@@ -22,7 +22,7 @@
       "name": "北海道警察・ほくとくん関連（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 10
+      "count": 11
     },
     {
       "id": "hokkaido-municipalities-news",
@@ -388,6 +388,22 @@
       "isDemo": false
     },
     {
+      "id": "hokkaido-municipalities-news-2026-10-16-札幌市南区-クマのような動物２頭目撃_車道を横断",
+      "date": "2026-10-16T07:00:00.000Z",
+      "area": "石狩・札幌",
+      "municipality": "札幌市南区",
+      "location": "札幌市南区（報道・公式発表）",
+      "lat": 42.9875,
+      "lng": 141.3531,
+      "type": "sighting",
+      "count": 1,
+      "description": "クマのような動物２頭目撃 車道を横断し公園へ立ち去る 札幌市南区の豊平川付近…市が注意呼びかける - Yahoo!ニュース",
+      "source": "道内自治体・報道 (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xOFBzYmx0WFlJck00eWIwam1mOHFWVUFmbXZheldRNlpJVjdidTlRVmVQS1laazVCdmI0ZkszLXlxd3VmWXh2YzNHQ2tTWHNUUktBUlo1T242czRWSWk5aklycDJFT3NlYnFkRmUwbG1qcFh1SklsZlAwZWxSU1U?oc=5",
+      "isApproximate": true,
+      "isDemo": false
+    },
+    {
       "id": "hokkaido-municipalities-news-2026-10-13-小樽市-小樽のクマ出没激減、本年度11件_昨",
       "date": "2026-10-13T07:00:00.000Z",
       "area": "後志・小樽",
@@ -496,22 +512,6 @@
       "description": "「クマスプレーを誤って浴びたようだ」登山中に女子高校生がクマ撃退スプレーを浴び、警察ヘリで救助 意識あり、会話もできる状態 学校行事で入山か 北海道新得町 | 北海道のニュース｜HBC北海道放送 - TBS NEWS DIG",
       "source": "北海道警察関連ニュース (RSS)",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ia1doWVpjZHl5OEQ0SG1uVXVBS0JLQXQ2NkdfaHQ5UElLLW9UcHBNWnlpTTJjYkdXMEV6dWNiWTFrOFdkdEcwclR5cXExdUVid0FGeGFqVHBSQQ?oc=5",
-      "isApproximate": true,
-      "isDemo": false
-    },
-    {
-      "id": "hokkaido-municipalities-news-2026-07-27-札幌市-ヒグマ対策（総合情報）_-_札幌市",
-      "date": "2026-07-27T07:00:00.000Z",
-      "area": "石狩・札幌",
-      "municipality": "札幌市",
-      "location": "札幌市（報道・公式発表）",
-      "lat": 43.0618,
-      "lng": 141.3545,
-      "type": "sighting",
-      "count": 1,
-      "description": "ヒグマ対策（総合情報） - 札幌市",
-      "source": "道内自治体・報道 (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BVWN6ck1wUS1KMHhHdEZ4M1dDUXNpWVhPZlJCYUkwR0FiQkxRVi1rXzhQQjRGVU5NRGxIV3JlckdrYkdyUFBjempycFRjSFJDOWUyR1VB?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
@@ -2965,6 +2965,22 @@
       "count": 1,
       "description": "カメラでヒグマを確認",
       "source": "札幌市オープンデータ (CKAN)",
+      "isDemo": false
+    },
+    {
+      "id": "hokkaido-police-news-2025-10-01-札幌市南区-住宅街でタクシー威嚇・うなり声・畑に",
+      "date": "2025-10-01T07:00:00.000Z",
+      "area": "石狩・札幌",
+      "municipality": "札幌市南区",
+      "location": "札幌市南区（報道・公式発表）",
+      "lat": 42.9875,
+      "lng": 141.3531,
+      "type": "sighting",
+      "count": 1,
+      "description": "住宅街でタクシー威嚇・うなり声・畑に3頭… 札幌にヒグマ出没多発 南区で1頭駆除 - 北海道新聞デジタル",
+      "source": "北海道警察関連ニュース (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ybDBteHBJcE1uNm1kaFdGVXU0cDF1Qkl3U3l3M0ZpcjliLU5oUnVVOVhqUzNMQUhzRmgwZkp0OEJHY1BMT2RJQWJQYkE2bDViNmFGcVlaWXF2Zw?oc=5",
+      "isApproximate": true,
       "isDemo": false
     },
     {
