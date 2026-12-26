@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:46:48.074Z",
+  "updatedAt": "2026-12-26T12:40:18.180Z",
   "sourceCount": 892,
   "sources": [
     {
@@ -29,7 +29,7 @@
       "name": "北海道内市町村 ヒグマ出没報道（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 30
+      "count": 31
     }
   ],
   "referenceLinks": [
