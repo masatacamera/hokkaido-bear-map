@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:40:18.180Z",
+  "updatedAt": "2026-12-26T18:34:53.934Z",
   "sourceCount": 892,
   "sources": [
     {
@@ -22,14 +22,14 @@
       "name": "北海道警察・ほくとくん関連（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 11
+      "count": 12
     },
     {
       "id": "hokkaido-municipalities-news",
       "name": "北海道内市町村 ヒグマ出没報道（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 31
+      "count": 30
     }
   ],
   "referenceLinks": [
@@ -51,22 +51,6 @@
     }
   ],
   "sightings": [
-    {
-      "id": "hokkaido-municipalities-news-2026-12-18-札幌市南区-北海道の２０２６年を振り返り_各地に",
-      "date": "2026-12-18T09:54:00.000Z",
-      "area": "石狩・札幌",
-      "municipality": "札幌市南区",
-      "location": "札幌市南区（報道・公式発表）",
-      "lat": 42.9875,
-      "lng": 141.3531,
-      "type": "sighting",
-      "count": 1,
-      "description": "北海道の２０２６年を振り返り 各地に出没するクマ 札幌では減少もシカが増加 去年と異なる“特徴” - HTB 北海道テレビ",
-      "source": "道内自治体・報道 (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mR2Y5c1lRQzgzTVBqYmZEcUdCcGU3WFdrTDhfWVVYR1FTalBmNmFwemVSb09hbFI5STdkZHJDeTVVN290UUNuZG54eWsxNkt5NVJ2SF9OTkt6UQ?oc=5",
-      "isApproximate": true,
-      "isDemo": false
-    },
     {
       "id": "hokkaido-municipalities-news-2026-12-07-札幌市-【ヒグマ速報】真冬を迎えた札幌市で”",
       "date": "2026-12-07T08:00:00.000Z",
@@ -2981,6 +2965,22 @@
       "count": 1,
       "description": "カメラでヒグマを確認",
       "source": "札幌市オープンデータ (CKAN)",
+      "isDemo": false
+    },
+    {
+      "id": "hokkaido-police-news-2025-10-01-札幌市南区-住宅街でタクシー威嚇・うなり声・畑に",
+      "date": "2025-10-01T07:00:00.000Z",
+      "area": "石狩・札幌",
+      "municipality": "札幌市南区",
+      "location": "札幌市南区（報道・公式発表）",
+      "lat": 42.9875,
+      "lng": 141.3531,
+      "type": "sighting",
+      "count": 1,
+      "description": "住宅街でタクシー威嚇・うなり声・畑に3頭… 札幌にヒグマ出没多発 南区で1頭駆除 - 北海道新聞デジタル",
+      "source": "北海道警察関連ニュース (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ybDBteHBJcE1uNm1kaFdGVXU0cDF1Qkl3U3l3M0ZpcjliLU5oUnVVOVhqUzNMQUhzRmgwZkp0OEJHY1BMT2RJQWJQYkE2bDViNmFGcVlaWXF2Zw?oc=5",
+      "isApproximate": true,
       "isDemo": false
     },
     {
