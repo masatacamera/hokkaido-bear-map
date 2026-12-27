@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T00:47:02.878Z",
-  "sourceCount": 891,
+  "updatedAt": "2026-12-27T06:46:43.143Z",
+  "sourceCount": 892,
   "sources": [
     {
       "id": "sapporo-ckan",
@@ -22,7 +22,7 @@
       "name": "北海道警察・ほくとくん関連（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 11
+      "count": 12
     },
     {
       "id": "hokkaido-municipalities-news",
@@ -484,6 +484,22 @@
       "isDemo": false
     },
     {
+      "id": "hokkaido-police-news-2026-08-05-新得町-「クマスプレーを誤って浴びたようだ」",
+      "date": "2026-08-05T07:00:00.000Z",
+      "area": "十勝・帯広",
+      "municipality": "新得町",
+      "location": "新得町（報道・公式発表）",
+      "lat": 43.0819,
+      "lng": 142.8331,
+      "type": "sighting",
+      "count": 1,
+      "description": "「クマスプレーを誤って浴びたようだ」登山中に女子高校生がクマ撃退スプレーを浴び、警察ヘリで救助 意識あり、会話もできる状態 学校行事で入山か 北海道新得町 | 北海道のニュース｜HBC北海道放送 - TBS NEWS DIG",
+      "source": "北海道警察関連ニュース (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ia1doWVpjZHl5OEQ0SG1uVXVBS0JLQXQ2NkdfaHQ5UElLLW9UcHBNWnlpTTJjYkdXMEV6dWNiWTFrOFdkdEcwclR5cXExdUVid0FGeGFqVHBSQQ?oc=5",
+      "isApproximate": true,
+      "isDemo": false
+    },
+    {
       "id": "hokkaido-police-news-2026-07-06-羅臼町-【ヒグマ速報】北海道のトムラウシ山で",
       "date": "2026-07-06T07:00:00.000Z",
       "area": "オホーツク・知床",
@@ -532,6 +548,22 @@
       "isDemo": false
     },
     {
+      "id": "hokkaido-police-news-2026-05-23-苫小牧市-＜ヒグマ出没中＞苫小牧で目撃_-_北",
+      "date": "2026-05-23T07:00:00.000Z",
+      "area": "胆振・登別/室蘭",
+      "municipality": "苫小牧市",
+      "location": "苫小牧市（報道・公式発表）",
+      "lat": 42.6342,
+      "lng": 141.6054,
+      "type": "sighting",
+      "count": 1,
+      "description": "＜ヒグマ出没中＞苫小牧で目撃 - 北海道新聞デジタル",
+      "source": "北海道警察関連ニュース (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FREFYSDMxYkJRRnBFUTVIenVYRTdaWjRJMng5TEtWdDZyVUIta2dRQktlTVpOY0V6Y1BEM2ZJNkR0b1YtUzgyaHlSV09ybi1aelhkM0FRTlpnZw?oc=5",
+      "isApproximate": true,
+      "isDemo": false
+    },
+    {
       "id": "hokkaido-municipalities-news-2026-05-23-苫小牧市-＜ヒグマ出没中＞苫小牧で目撃_-_北",
       "date": "2026-05-23T07:00:00.000Z",
       "area": "胆振・登別/室蘭",
@@ -576,22 +608,6 @@
       "description": "電気柵、ヒグマ対策に効果 北海道警察北見方面本部が専門家招き講習会 - 北海道新聞デジタル",
       "source": "北海道警察関連ニュース (RSS)",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1USFpqeTBFZkt3MUZqbGVLeWFQQzNoWWh5dXl5emlZSnVHSDdrQ0I3dkVyRGZSRVhoLUhTSk5SemFKZmQwTUlleEFXLWxRZkdXNlpTWFFpNHpudw?oc=5",
-      "isApproximate": true,
-      "isDemo": false
-    },
-    {
-      "id": "hokkaido-police-news-2026-01-23-釧路市-ヒグマ目撃_25年681件_北海道警",
-      "date": "2026-01-23T08:00:00.000Z",
-      "area": "釧路・根室",
-      "municipality": "釧路市",
-      "location": "釧路市（報道・公式発表）",
-      "lat": 42.9849,
-      "lng": 144.3814,
-      "type": "sighting",
-      "count": 1,
-      "description": "ヒグマ目撃 25年681件 北海道警察釧路方面本部管内、高止まり続く - 北海道新聞デジタル",
-      "source": "北海道警察関連ニュース (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLUmFnYWhsXzNEQ0xVbnY4dENZd19BcDU1bmZySTE5Y3gyU1JiZVlORk1PR2tydUktYmFMejlLeDhvUG1OYUJ5RTJ6TERKOWN1NTc5RXVLWlRBQQ?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
