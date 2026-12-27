@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T18:34:53.934Z",
-  "sourceCount": 892,
+  "updatedAt": "2026-12-27T00:47:02.878Z",
+  "sourceCount": 891,
   "sources": [
     {
       "id": "sapporo-ckan",
@@ -22,7 +22,7 @@
       "name": "北海道警察・ほくとくん関連（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 12
+      "count": 11
     },
     {
       "id": "hokkaido-municipalities-news",
@@ -480,22 +480,6 @@
       "description": "クマと接触か？車体に動物の毛が…乗用車が中央分離帯に衝突し横転_運転の20～30代くらいの男性死亡_現場付近では頻繁に「ヒグマ」出没〈北海道根室市〉 - UHB 北海道文化放送",
       "source": "道内自治体・報道 (RSS)",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91SGlYNzNZQU9oZF8yLTQzNEtmUUVMZEVQcE9rX3drTFNpV2U0aHgzUVRvRWFNeEMzV2hxWXRISGRBc1U1Wk94WVpHLXByWXJzTnBVcFRwUQ?oc=5",
-      "isApproximate": true,
-      "isDemo": false
-    },
-    {
-      "id": "hokkaido-police-news-2026-08-05-新得町-「クマスプレーを誤って浴びたようだ」",
-      "date": "2026-08-05T07:00:00.000Z",
-      "area": "十勝・帯広",
-      "municipality": "新得町",
-      "location": "新得町（報道・公式発表）",
-      "lat": 43.0819,
-      "lng": 142.8331,
-      "type": "sighting",
-      "count": 1,
-      "description": "「クマスプレーを誤って浴びたようだ」登山中に女子高校生がクマ撃退スプレーを浴び、警察ヘリで救助 意識あり、会話もできる状態 学校行事で入山か 北海道新得町 | 北海道のニュース｜HBC北海道放送 - TBS NEWS DIG",
-      "source": "北海道警察関連ニュース (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ia1doWVpjZHl5OEQ0SG1uVXVBS0JLQXQ2NkdfaHQ5UElLLW9UcHBNWnlpTTJjYkdXMEV6dWNiWTFrOFdkdEcwclR5cXExdUVid0FGeGFqVHBSQQ?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
