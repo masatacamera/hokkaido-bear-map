@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:51:15.695Z",
+  "updatedAt": "2026-12-28T07:15:32.077Z",
   "sourceCount": 892,
   "sources": [
     {
@@ -22,14 +22,14 @@
       "name": "北海道警察・ほくとくん関連（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 10
+      "count": 11
     },
     {
       "id": "hokkaido-municipalities-news",
       "name": "北海道内市町村 ヒグマ出没報道（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 32
+      "count": 31
     }
   ],
   "referenceLinks": [
@@ -420,8 +420,8 @@
       "isDemo": false
     },
     {
-      "id": "hokkaido-municipalities-news-2026-10-13-小樽市-小樽のクマ出没激減、本年度11件_昨",
-      "date": "2026-10-13T07:00:00.000Z",
+      "id": "hokkaido-municipalities-news-2026-10-14-小樽市-小樽のクマ出没激減、本年度11件_昨",
+      "date": "2026-10-14T07:00:00.000Z",
       "area": "後志・小樽",
       "municipality": "小樽市",
       "location": "小樽市（報道・公式発表）",
@@ -564,22 +564,6 @@
       "isDemo": false
     },
     {
-      "id": "hokkaido-municipalities-news-2026-05-23-苫小牧市-＜ヒグマ出没中＞苫小牧で目撃_-_北",
-      "date": "2026-05-23T07:00:00.000Z",
-      "area": "胆振・登別/室蘭",
-      "municipality": "苫小牧市",
-      "location": "苫小牧市（報道・公式発表）",
-      "lat": 42.6342,
-      "lng": 141.6054,
-      "type": "sighting",
-      "count": 1,
-      "description": "＜ヒグマ出没中＞苫小牧で目撃 - 北海道新聞デジタル",
-      "source": "道内自治体・報道 (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FREFYSDMxYkJRRnBFUTVIenVYRTdaWjRJMng5TEtWdDZyVUIta2dRQktlTVpOY0V6Y1BEM2ZJNkR0b1YtUzgyaHlSV09ybi1aelhkM0FRTlpnZw?oc=5",
-      "isApproximate": true,
-      "isDemo": false
-    },
-    {
       "id": "hokkaido-police-news-2026-03-30-函館市-「クマ出没を認知した際のタイムリーな",
       "date": "2026-03-30T07:00:00.000Z",
       "area": "渡島・函館",
@@ -592,6 +576,22 @@
       "description": "「クマ出没を認知した際のタイムリーな情報発信と適切な現場活動を行う」_伊藤健一北海道警察函館方面本部長が着任会見_関東管区警察学校長などを歴任〈北海道函館市〉 - UHB 北海道文化放送",
       "source": "北海道警察関連ニュース (RSS)",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QMmNiMUstYVVCYzdZVlI4ejlUVlRoTDQ2b3VwX3lleG5WdG5ka3Y3bDR5TkhiaGlpcC11R1BDaVZWR09WY2ZibzN0XzMxSC1CbkFaa2dqOA?oc=5",
+      "isApproximate": true,
+      "isDemo": false
+    },
+    {
+      "id": "hokkaido-police-news-2026-03-21-旭川市-【クマ出没】前日に続き再び…旭川紋別",
+      "date": "2026-03-21T07:00:00.000Z",
+      "area": "上川・旭川",
+      "municipality": "旭川市",
+      "location": "旭川市（報道・公式発表）",
+      "lat": 43.7706,
+      "lng": 142.365,
+      "type": "sighting",
+      "count": 1,
+      "description": "【クマ出没】前日に続き再び…旭川紋別道の路肩に1頭、目撃したドライバーが通報、巻き込まれた車なく交通規制の予定なし 警察は警戒強化 | 北海道のニュース｜HBC北海道放送 (1ページ) - TBS NEWS DIG",
+      "source": "北海道警察関連ニュース (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDcDdTOVRDejJVQ3VGNkY3bFBadzhyVURhNEhrV1VGc1VCSmJuTVphYUQyaFJmX2hGMEdLQXJyblZrbUNxNS1zUjNsSVJPa045SGRtSGFEbjV3R3JmdUE1Q29oNEszM3M?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
