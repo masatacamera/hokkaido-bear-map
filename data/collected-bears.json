@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T12:50:32.918Z",
-  "sourceCount": 891,
+  "updatedAt": "2026-12-29T18:45:21.674Z",
+  "sourceCount": 893,
   "sources": [
     {
       "id": "sapporo-ckan",
@@ -22,14 +22,14 @@
       "name": "北海道警察・ほくとくん関連（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 10
+      "count": 11
     },
     {
       "id": "hokkaido-municipalities-news",
       "name": "北海道内市町村 ヒグマ出没報道（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 31
+      "count": 32
     }
   ],
   "referenceLinks": [
@@ -208,6 +208,22 @@
       "description": "【ヒグマ速報】観光客が目撃し通報「草地を歩いている！」網走監獄周辺の森に『1.5メートルのクマ』周辺には飲食店・住宅街も 警戒続く〈北海道網走市〉 - UHB 北海道文化放送",
       "source": "道内自治体・報道 (RSS)",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGNHEyZkxtSnpGWXJ3R3FLYWJNcGMzN0ZoWjYzTHRSTE5HNGJrLVJEaTZGb2RhUWxhSkxZckt1TC1BZlUzT21Mb2FMMkR0aUJHU0ZKOFIzNA?oc=5",
+      "isApproximate": true,
+      "isDemo": false
+    },
+    {
+      "id": "hokkaido-municipalities-news-2026-11-15-小樽市-【ヒグマ速報】住宅街でゴミ出し中に3",
+      "date": "2026-11-15T08:00:00.000Z",
+      "area": "後志・小樽",
+      "municipality": "小樽市",
+      "location": "小樽市（報道・公式発表）",
+      "lat": 43.1907,
+      "lng": 140.9947,
+      "type": "sighting",
+      "count": 1,
+      "description": "【ヒグマ速報】住宅街でゴミ出し中に30メートル先で「クマのような動物が道路にいた」目撃した動物は体長約1メートル…警察が警戒強める〈北海道小樽市〉 - Yahoo!ニュース",
+      "source": "道内自治体・報道 (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NZGZjcHpNUjc0eS00Y1RUaUtYWFNic3kzUFN1YWRpUGRwQl9CU1o5R0txYThRZDhWNEg0d0sxOGVmc2VNTm1NaHZiTU9sc3E4ekRod2FJMGtBN3JrdDdHNVU0SGlOMDl1d19hd3I0ZEYtN05XTXl5NlB4TF81WkE?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
@@ -2965,6 +2981,22 @@
       "count": 1,
       "description": "カメラでヒグマを確認",
       "source": "札幌市オープンデータ (CKAN)",
+      "isDemo": false
+    },
+    {
+      "id": "hokkaido-police-news-2025-10-01-札幌市南区-住宅街でタクシー威嚇・うなり声・畑に",
+      "date": "2025-10-01T07:00:00.000Z",
+      "area": "石狩・札幌",
+      "municipality": "札幌市南区",
+      "location": "札幌市南区（報道・公式発表）",
+      "lat": 42.9875,
+      "lng": 141.3531,
+      "type": "sighting",
+      "count": 1,
+      "description": "住宅街でタクシー威嚇・うなり声・畑に3頭… 札幌にヒグマ出没多発 南区で1頭駆除 - 北海道新聞デジタル",
+      "source": "北海道警察関連ニュース (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ybDBteHBJcE1uNm1kaFdGVXU0cDF1Qkl3U3l3M0ZpcjliLU5oUnVVOVhqUzNMQUhzRmgwZkp0OEJHY1BMT2RJQWJQYkE2bDViNmFGcVlaWXF2Zw?oc=5",
+      "isApproximate": true,
       "isDemo": false
     },
     {
