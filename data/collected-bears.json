@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T18:45:21.674Z",
-  "sourceCount": 893,
+  "updatedAt": "2026-12-30T00:48:30.914Z",
+  "sourceCount": 892,
   "sources": [
     {
       "id": "sapporo-ckan",
@@ -22,7 +22,7 @@
       "name": "北海道警察・ほくとくん関連（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     {
       "id": "hokkaido-municipalities-news",
@@ -53,7 +53,7 @@
   "sightings": [
     {
       "id": "hokkaido-municipalities-news-2026-12-28-北見市-【ヒグマ速報】冬眠は…「クマみたいな",
-      "date": "2026-12-28T22:49:02.000Z",
+      "date": "2026-12-28T22:53:04.000Z",
       "area": "オホーツク・知床",
       "municipality": "北見市",
       "location": "北見市（報道・公式発表）",
@@ -61,9 +61,9 @@
       "lng": 143.8908,
       "type": "sighting",
       "count": 1,
-      "description": "【ヒグマ速報】冬眠は…「クマみたいな動物を見た」付近住人の110番通報_真冬の北見市でクマのような動物1頭を目撃…警察は防犯メールなどで注意呼びかけ_29日には現地調査方針〈北海道北見市〉 - Yahoo!ニュース",
+      "description": "【ヒグマ速報】冬眠は…「クマみたいな動物を見た」付近住人の110番通報_真冬の北見市でクマのような動物1頭を目撃…警察は防犯メールなどで注意呼びかけ_29日には現地調査方針〈北海道北見市〉 - UHB 北海道文化放送",
       "source": "道内自治体・報道 (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxZ2NUNXFUZ2xXRXNfdEVKSWNjQWlST05UeF9yU2FrazdFeEt4dWpfUXcyRlNOTDduT1BYcWVKNEplcHhWNW5JWUQ4MWItVGdVQk1FRC1sY2FGY3V2cXVLQUV1SFZzUE42YjFWUTFnX2c4RzVGZzFGSzJXek1oLTA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFSWJhZlFlOTlhMUZRNERmWjY2bjdqUTFURGZTZmRfUnNfcFE3Y2lKTXo2ZWRlMDkyRW04WmY5THE5LUVxeEZZN2ZEdHV1Sy01ZmxBaGpxdw?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
@@ -2981,22 +2981,6 @@
       "count": 1,
       "description": "カメラでヒグマを確認",
       "source": "札幌市オープンデータ (CKAN)",
-      "isDemo": false
-    },
-    {
-      "id": "hokkaido-police-news-2025-10-01-札幌市南区-住宅街でタクシー威嚇・うなり声・畑に",
-      "date": "2025-10-01T07:00:00.000Z",
-      "area": "石狩・札幌",
-      "municipality": "札幌市南区",
-      "location": "札幌市南区（報道・公式発表）",
-      "lat": 42.9875,
-      "lng": 141.3531,
-      "type": "sighting",
-      "count": 1,
-      "description": "住宅街でタクシー威嚇・うなり声・畑に3頭… 札幌にヒグマ出没多発 南区で1頭駆除 - 北海道新聞デジタル",
-      "source": "北海道警察関連ニュース (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ybDBteHBJcE1uNm1kaFdGVXU0cDF1Qkl3U3l3M0ZpcjliLU5oUnVVOVhqUzNMQUhzRmgwZkp0OEJHY1BMT2RJQWJQYkE2bDViNmFGcVlaWXF2Zw?oc=5",
-      "isApproximate": true,
       "isDemo": false
     },
     {
