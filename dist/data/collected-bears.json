@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T12:47:12.696Z",
-  "sourceCount": 891,
+  "updatedAt": "2026-12-30T23:17:46.272Z",
+  "sourceCount": 892,
   "sources": [
     {
       "id": "sapporo-ckan",
@@ -29,7 +29,7 @@
       "name": "北海道内市町村 ヒグマ出没報道（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 31
+      "count": 32
     }
   ],
   "referenceLinks": [
@@ -192,6 +192,22 @@
       "description": "【ヒグマ速報】雪が降る札幌市内の国道を走行中の車内からクマ目撃―近くには住宅街が立ち並び小学校も―10メートルほど先を体長約1.5メートルのクマが横断…警察が警戒＜北海道＞ - UHB 北海道文化放送",
       "source": "道内自治体・報道 (RSS)",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84VlhBcGtJUG5pbkRCVVhoekhTOHRUTUlaQ2Q2WG0yX1RHX2pvU0EzclZkbHRiRm9nd2NwVEQ1Y20xeVhpV1JsaHRFOVRjMkZNeGpqVjFCaw?oc=5",
+      "isApproximate": true,
+      "isDemo": false
+    },
+    {
+      "id": "hokkaido-municipalities-news-2026-11-15-網走市-【ヒグマ速報】観光客が目撃し通報「草",
+      "date": "2026-11-15T22:16:36.000Z",
+      "area": "オホーツク・知床",
+      "municipality": "網走市",
+      "location": "網走市（報道・公式発表）",
+      "lat": 44.0206,
+      "lng": 144.2735,
+      "type": "sighting",
+      "count": 1,
+      "description": "【ヒグマ速報】観光客が目撃し通報「草地を歩いている！」網走監獄周辺の森に『1.5メートルのクマ』周辺には飲食店・住宅街も 警戒続く〈北海道網走市〉 - UHB 北海道文化放送",
+      "source": "道内自治体・報道 (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGNHEyZkxtSnpGWXJ3R3FLYWJNcGMzN0ZoWjYzTHRSTE5HNGJrLVJEaTZGb2RhUWxhSkxZckt1TC1BZlUzT21Mb2FMMkR0aUJHU0ZKOFIzNA?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
