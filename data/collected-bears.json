@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T00:48:30.914Z",
-  "sourceCount": 892,
+  "updatedAt": "2026-12-30T06:57:42.074Z",
+  "sourceCount": 893,
   "sources": [
     {
       "id": "sapporo-ckan",
@@ -29,7 +29,7 @@
       "name": "北海道内市町村 ヒグマ出没報道（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 32
+      "count": 33
     }
   ],
   "referenceLinks": [
@@ -84,6 +84,22 @@
       "isDemo": false
     },
     {
+      "id": "hokkaido-municipalities-news-2026-12-15-千歳市-クマのような動物3頭をドライバーが目",
+      "date": "2026-12-15T08:00:00.000Z",
+      "area": "石狩・札幌",
+      "municipality": "千歳市",
+      "location": "千歳市（報道・公式発表）",
+      "lat": 42.8208,
+      "lng": 141.6508,
+      "type": "sighting",
+      "count": 1,
+      "description": "クマのような動物3頭をドライバーが目撃 体長1.5～2メートルか 北海道千歳市 - Yahoo!ニュース",
+      "source": "道内自治体・報道 (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiREhwLTUwdldBMWxCX0pQcDVBQXRDLXFWUEZDVkRmSUZ6VDNERWlZcWRIN0hudnRVMnNzcGlVU1ZuWmV0UGZLbFZtY0xUZGFFYWlRZU10aEdveE5Xb1J3MVhfeHI1bzc0U0dTeDNtelFOS05fdmItTVI4YmFDcWc?oc=5",
+      "isApproximate": true,
+      "isDemo": false
+    },
+    {
       "id": "hokkaido-municipalities-news-2026-12-09-紋別市-【ヒグマ速報】冬眠前のエサ求めて人里",
       "date": "2026-12-09T08:00:00.000Z",
       "area": "オホーツク・知床",
@@ -132,18 +148,18 @@
       "isDemo": false
     },
     {
-      "id": "hokkaido-municipalities-news-2026-11-23-札幌市南区-国道230号でクマ目撃…山方向に立ち",
-      "date": "2026-11-23T08:00:00.000Z",
-      "area": "石狩・札幌",
-      "municipality": "札幌市南区",
-      "location": "札幌市南区（報道・公式発表）",
-      "lat": 42.9875,
-      "lng": 141.3531,
-      "type": "sighting",
+      "id": "hokkaido-municipalities-news-2026-11-26-福島町-【ヒグマ速報】2025年度は”過去最",
+      "date": "2026-11-26T22:22:53.000Z",
+      "area": "渡島・函館",
+      "municipality": "福島町",
+      "location": "福島町（報道・公式発表）",
+      "lat": 41.4822,
+      "lng": 140.2512,
+      "type": "damage",
       "count": 1,
-      "description": "国道230号でクマ目撃…山方向に立ち去る 助手席の女性が通報 付近には住宅も 札幌市南区 - Yahoo!ニュース",
+      "description": "【ヒグマ速報】2025年度は”過去最多”2307頭のクマ捕獲_福島町や斜里町の羅臼岳で死亡事故が発生「ドングリなど実なりが悪い傾向だった」出没数も急増か？目撃件数5000件超〈北海道〉 - UHB 北海道文化放送",
       "source": "道内自治体・報道 (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lTUotQWtKVVI5ZkdvQlpQLVNMTVZaMVMtanBVc3N1UVMzRjd1QnVldVhHelJEQXZBLUlxSFlmTGdqUFhPWF9oanJQSTBNYW9YbWpzeDh4d3RLQmZNTmwzV2hCSzl1RHJvUGpneGl4eEprSlZvRnFIQ2tUbVRpOFk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OSkgza2dwdkRFeUpOTzlFcFM2WWRkLXRqVUQ1VjdGaW93WU9nTEVfZEtrMUhkQjRzeE1VUjFYTGp5cS0tNW1WZVNwUmhxMTAzd0dGQUZYcw?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
