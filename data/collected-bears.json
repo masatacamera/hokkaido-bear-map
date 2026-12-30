@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T06:57:42.074Z",
-  "sourceCount": 893,
+  "updatedAt": "2026-12-30T12:47:12.696Z",
+  "sourceCount": 891,
   "sources": [
     {
       "id": "sapporo-ckan",
@@ -29,7 +29,7 @@
       "name": "北海道内市町村 ヒグマ出没報道（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 33
+      "count": 31
     }
   ],
   "referenceLinks": [
@@ -80,22 +80,6 @@
       "description": "北海道の２０２６年を振り返り 各地に出没するクマ 札幌では減少もシカが増加 去年と異なる“特徴” - HTB 北海道テレビ",
       "source": "道内自治体・報道 (RSS)",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mR2Y5c1lRQzgzTVBqYmZEcUdCcGU3WFdrTDhfWVVYR1FTalBmNmFwemVSb09hbFI5STdkZHJDeTVVN290UUNuZG54eWsxNkt5NVJ2SF9OTkt6UQ?oc=5",
-      "isApproximate": true,
-      "isDemo": false
-    },
-    {
-      "id": "hokkaido-municipalities-news-2026-12-15-千歳市-クマのような動物3頭をドライバーが目",
-      "date": "2026-12-15T08:00:00.000Z",
-      "area": "石狩・札幌",
-      "municipality": "千歳市",
-      "location": "千歳市（報道・公式発表）",
-      "lat": 42.8208,
-      "lng": 141.6508,
-      "type": "sighting",
-      "count": 1,
-      "description": "クマのような動物3頭をドライバーが目撃 体長1.5～2メートルか 北海道千歳市 - Yahoo!ニュース",
-      "source": "道内自治体・報道 (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiREhwLTUwdldBMWxCX0pQcDVBQXRDLXFWUEZDVkRmSUZ6VDNERWlZcWRIN0hudnRVMnNzcGlVU1ZuWmV0UGZLbFZtY0xUZGFFYWlRZU10aEdveE5Xb1J3MVhfeHI1bzc0U0dTeDNtelFOS05fdmItTVI4YmFDcWc?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
@@ -208,22 +192,6 @@
       "description": "【ヒグマ速報】雪が降る札幌市内の国道を走行中の車内からクマ目撃―近くには住宅街が立ち並び小学校も―10メートルほど先を体長約1.5メートルのクマが横断…警察が警戒＜北海道＞ - UHB 北海道文化放送",
       "source": "道内自治体・報道 (RSS)",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84VlhBcGtJUG5pbkRCVVhoekhTOHRUTUlaQ2Q2WG0yX1RHX2pvU0EzclZkbHRiRm9nd2NwVEQ1Y20xeVhpV1JsaHRFOVRjMkZNeGpqVjFCaw?oc=5",
-      "isApproximate": true,
-      "isDemo": false
-    },
-    {
-      "id": "hokkaido-municipalities-news-2026-11-15-網走市-【ヒグマ速報】観光客が目撃し通報「草",
-      "date": "2026-11-15T22:16:36.000Z",
-      "area": "オホーツク・知床",
-      "municipality": "網走市",
-      "location": "網走市（報道・公式発表）",
-      "lat": 44.0206,
-      "lng": 144.2735,
-      "type": "sighting",
-      "count": 1,
-      "description": "【ヒグマ速報】観光客が目撃し通報「草地を歩いている！」網走監獄周辺の森に『1.5メートルのクマ』周辺には飲食店・住宅街も 警戒続く〈北海道網走市〉 - UHB 北海道文化放送",
-      "source": "道内自治体・報道 (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGNHEyZkxtSnpGWXJ3R3FLYWJNcGMzN0ZoWjYzTHRSTE5HNGJrLVJEaTZGb2RhUWxhSkxZckt1TC1BZlUzT21Mb2FMMkR0aUJHU0ZKOFIzNA?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
@@ -436,8 +404,8 @@
       "isDemo": false
     },
     {
-      "id": "hokkaido-municipalities-news-2026-10-14-小樽市-小樽のクマ出没激減、本年度11件_昨",
-      "date": "2026-10-14T07:00:00.000Z",
+      "id": "hokkaido-municipalities-news-2026-10-13-小樽市-小樽のクマ出没激減、本年度11件_昨",
+      "date": "2026-10-13T07:00:00.000Z",
       "area": "後志・小樽",
       "municipality": "小樽市",
       "location": "小樽市（報道・公式発表）",
@@ -2643,9 +2611,9 @@
       "lng": 141.3545,
       "type": "sighting",
       "count": 1,
-      "description": "「単独で行動せず、必ずクマ撃退スプレー携帯を」 連日クマ出没が続く札幌市 秋の山菜採りシーズンに向け 警察や自治体がクマへの注意や遭難防止を呼びかけ | 北海道のニュース｜HBC北海道放送 (1ページ) - TBS NEWS DIG",
+      "description": "「単独で行動せず、必ずクマ撃退スプレー携帯を」 連日クマ出没が続く札幌市 秋の山菜採りシーズンに向け 警察や自治体がクマへの注意や遭難防止を呼びかけ - TBS NEWS DIG",
       "source": "北海道警察関連ニュース (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Dak44NDZaMWwyRUM3RlJxSldvQWo2S0wyNkdtRnpPUkk4LTVJS01kZFpPMElKNEh2clc0OU1QY0U0aGRJQjNpNnBQLUVRcmQyNFJ5T2pNUjVnR2NhTkRhTk16cng4Tl9TSkhzZWdFQXVWdHM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44SkNrM3BiNm9fZWtZdEFZeDRNOWd1ZHcydVZ3SVJCa1k0VW5PLVNvOEJDdkwxR2RPcXhBYndWOFd0ckxOVUdGRlhoTU9nNmE0b3lHNlBkS0NmMmJuSzZZX2pacjJXU3c?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
