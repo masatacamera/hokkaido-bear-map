@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T12:47:49.276Z",
-  "sourceCount": 892,
+  "updatedAt": "2026-12-31T18:40:38.711Z",
+  "sourceCount": 895,
   "sources": [
     {
       "id": "sapporo-ckan",
@@ -22,7 +22,7 @@
       "name": "北海道警察・ほくとくん関連（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 10
+      "count": 13
     },
     {
       "id": "hokkaido-municipalities-news",
@@ -212,22 +212,6 @@
       "isDemo": false
     },
     {
-      "id": "hokkaido-municipalities-news-2026-11-15-小樽市-【ヒグマ速報】住宅街でゴミ出し中に3",
-      "date": "2026-11-15T08:00:00.000Z",
-      "area": "後志・小樽",
-      "municipality": "小樽市",
-      "location": "小樽市（報道・公式発表）",
-      "lat": 43.1907,
-      "lng": 140.9947,
-      "type": "sighting",
-      "count": 1,
-      "description": "【ヒグマ速報】住宅街でゴミ出し中に30メートル先で「クマのような動物が道路にいた」目撃した動物は体長約1メートル…警察が警戒強める〈北海道小樽市〉 - Yahoo!ニュース",
-      "source": "道内自治体・報道 (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NZGZjcHpNUjc0eS00Y1RUaUtYWFNic3kzUFN1YWRpUGRwQl9CU1o5R0txYThRZDhWNEg0d0sxOGVmc2VNTm1NaHZiTU9sc3E4ekRod2FJMGtBN3JrdDdHNVU0SGlOMDl1d19hd3I0ZEYtN05XTXl5NlB4TF81WkE?oc=5",
-      "isApproximate": true,
-      "isDemo": false
-    },
-    {
       "id": "hokkaido-municipalities-news-2026-11-11-富良野市-家の中から目撃…約２０m先に体長２m",
       "date": "2026-11-11T08:00:00.000Z",
       "area": "上川・旭川",
@@ -288,6 +272,22 @@
       "description": "【ヒグマ速報】「トラックに迫る黒い動物」バス停近くに“子グマ”か…後続車の運転手が目撃…日没で痕跡確認できず11月1日朝に再調査〈北海道札幌市清田区〉 - Yahoo!ニュース",
       "source": "道内自治体・報道 (RSS)",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WZUFrdjNzdXE4Nm1xU1RkYWNhZXFzZC0yRU1fdi1WYU9IRzBwbGd0c1pVZHZqeENJb2Y0VnlwTVg0a2h2NDcwUnVCeEFFb0puRW42Uk5WWVU0MkV5RU9DeG5vLW5VNm94Y3lWTFNoRUxXcTVON1RqZF9iQlVZWEk?oc=5",
+      "isApproximate": true,
+      "isDemo": false
+    },
+    {
+      "id": "hokkaido-police-news-2026-10-30-釧路市-ヒグマ出没に備え「緊急銃猟」の訓練_",
+      "date": "2026-10-30T07:00:00.000Z",
+      "area": "釧路・根室",
+      "municipality": "釧路市",
+      "location": "釧路市（報道・公式発表）",
+      "lat": 42.9849,
+      "lng": 144.3814,
+      "type": "sighting",
+      "count": 1,
+      "description": "ヒグマ出没に備え「緊急銃猟」の訓練 釧路市で初めて - 北海道新聞デジタル",
+      "source": "北海道警察関連ニュース (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xSElDMFdwclp0WnNVeV82QzN3eW9oTnpPZDBnNGxZZWxkT25QYmlzQzZEZmNxcGxQZm44bEN3TG1RcllmZGV0MUIwQjJ6cV9Tek1GNEFCUVE3UQ?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
@@ -384,6 +384,22 @@
       "description": "【ヒグマ速報】登山道の先にクマの\"お尻\"が…札幌市中央区旭丘の藻岩山で目撃情報 - Yahoo!ニュース",
       "source": "道内自治体・報道 (RSS)",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sVFlpOWNfeGI3UGNLWXNfcHFIeVhod2IyeERDamljOWtIUENGVUkxUHBvNlVXcHBweDdkLV90RUdxaE1Cb1VNM09NOU93SmRNaFM1RGI2bnFsT3VkWGpIXzFXZWkxUGxaaDFxem5EcmtNM0Y1QzFrZFRDcUxNTnc?oc=5",
+      "isApproximate": true,
+      "isDemo": false
+    },
+    {
+      "id": "hokkaido-municipalities-news-2026-10-21-小樽市-ヒグマ出没情報_小樽市、積丹町_-_",
+      "date": "2026-10-21T07:00:00.000Z",
+      "area": "後志・小樽",
+      "municipality": "小樽市",
+      "location": "小樽市（報道・公式発表）",
+      "lat": 43.1907,
+      "lng": 140.9947,
+      "type": "sighting",
+      "count": 1,
+      "description": "ヒグマ出没情報 小樽市、積丹町 - 北海道新聞デジタル",
+      "source": "道内自治体・報道 (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DQnNiQzFveFhtNUNFUmpwMjhHS1FKR05RaU1zWHpIaFkyVGFYM2RrNmM4eFgwQ28zbWlzUm5CU0lzYlpwVXkxVnlLc3l3b3dNU3JIcEVMc055Zw?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
@@ -624,6 +640,22 @@
       "description": "電気柵、ヒグマ対策に効果 北海道警察北見方面本部が専門家招き講習会 - 北海道新聞デジタル",
       "source": "北海道警察関連ニュース (RSS)",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1USFpqeTBFZkt3MUZqbGVLeWFQQzNoWWh5dXl5emlZSnVHSDdrQ0I3dkVyRGZSRVhoLUhTSk5SemFKZmQwTUlleEFXLWxRZkdXNlpTWFFpNHpudw?oc=5",
+      "isApproximate": true,
+      "isDemo": false
+    },
+    {
+      "id": "hokkaido-police-news-2026-01-23-釧路市-ヒグマ目撃_25年681件_北海道警",
+      "date": "2026-01-23T08:00:00.000Z",
+      "area": "釧路・根室",
+      "municipality": "釧路市",
+      "location": "釧路市（報道・公式発表）",
+      "lat": 42.9849,
+      "lng": 144.3814,
+      "type": "sighting",
+      "count": 1,
+      "description": "ヒグマ目撃 25年681件 北海道警察釧路方面本部管内、高止まり続く - 北海道新聞デジタル",
+      "source": "北海道警察関連ニュース (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLUmFnYWhsXzNEQ0xVbnY4dENZd19BcDU1bmZySTE5Y3gyU1JiZVlORk1PR2tydUktYmFMejlLeDhvUG1OYUJ5RTJ6TERKOWN1NTc5RXVLWlRBQQ?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
@@ -2981,6 +3013,22 @@
       "count": 1,
       "description": "カメラでヒグマを確認",
       "source": "札幌市オープンデータ (CKAN)",
+      "isDemo": false
+    },
+    {
+      "id": "hokkaido-police-news-2025-10-01-札幌市南区-住宅街でタクシー威嚇・うなり声・畑に",
+      "date": "2025-10-01T07:00:00.000Z",
+      "area": "石狩・札幌",
+      "municipality": "札幌市南区",
+      "location": "札幌市南区（報道・公式発表）",
+      "lat": 42.9875,
+      "lng": 141.3531,
+      "type": "sighting",
+      "count": 1,
+      "description": "住宅街でタクシー威嚇・うなり声・畑に3頭… 札幌にヒグマ出没多発 南区で1頭駆除 - 北海道新聞デジタル",
+      "source": "北海道警察関連ニュース (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ybDBteHBJcE1uNm1kaFdGVXU0cDF1Qkl3U3l3M0ZpcjliLU5oUnVVOVhqUzNMQUhzRmgwZkp0OEJHY1BMT2RJQWJQYkE2bDViNmFGcVlaWXF2Zw?oc=5",
+      "isApproximate": true,
       "isDemo": false
     },
     {
