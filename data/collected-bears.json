@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:40:38.711Z",
+  "updatedAt": "2027-01-01T00:51:34.359Z",
   "sourceCount": 895,
   "sources": [
     {
@@ -22,14 +22,14 @@
       "name": "北海道警察・ほくとくん関連（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 13
+      "count": 12
     },
     {
       "id": "hokkaido-municipalities-news",
       "name": "北海道内市町村 ヒグマ出没報道（RSS監視）",
       "type": "rss",
       "status": "ok",
-      "count": 32
+      "count": 33
     }
   ],
   "referenceLinks": [
@@ -80,6 +80,22 @@
       "description": "北海道の２０２６年を振り返り 各地に出没するクマ 札幌では減少もシカが増加 去年と異なる“特徴” - HTB 北海道テレビ",
       "source": "道内自治体・報道 (RSS)",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mR2Y5c1lRQzgzTVBqYmZEcUdCcGU3WFdrTDhfWVVYR1FTalBmNmFwemVSb09hbFI5STdkZHJDeTVVN290UUNuZG54eWsxNkt5NVJ2SF9OTkt6UQ?oc=5",
+      "isApproximate": true,
+      "isDemo": false
+    },
+    {
+      "id": "hokkaido-municipalities-news-2026-12-15-千歳市-クマのような動物3頭をドライバーが目",
+      "date": "2026-12-15T08:00:00.000Z",
+      "area": "石狩・札幌",
+      "municipality": "千歳市",
+      "location": "千歳市（報道・公式発表）",
+      "lat": 42.8208,
+      "lng": 141.6508,
+      "type": "sighting",
+      "count": 1,
+      "description": "クマのような動物3頭をドライバーが目撃 体長1.5～2メートルか 北海道千歳市 - Yahoo!ニュース",
+      "source": "道内自治体・報道 (RSS)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiREhwLTUwdldBMWxCX0pQcDVBQXRDLXFWUEZDVkRmSUZ6VDNERWlZcWRIN0hudnRVMnNzcGlVU1ZuWmV0UGZLbFZtY0xUZGFFYWlRZU10aEdveE5Xb1J3MVhfeHI1bzc0U0dTeDNtelFOS05fdmItTVI4YmFDcWc?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
@@ -608,22 +624,6 @@
       "description": "【クマ出没】前日に続き再び…旭川紋別道の路肩に1頭、目撃したドライバーが通報、巻き込まれた車なく交通規制の予定なし 警察は警戒強化 | 北海道のニュース｜HBC北海道放送 (1ページ) - TBS NEWS DIG",
       "source": "北海道警察関連ニュース (RSS)",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDcDdTOVRDejJVQ3VGNkY3bFBadzhyVURhNEhrV1VGc1VCSmJuTVphYUQyaFJmX2hGMEdLQXJyblZrbUNxNS1zUjNsSVJPa045SGRtSGFEbjV3R3JmdUE1Q29oNEszM3M?oc=5",
-      "isApproximate": true,
-      "isDemo": false
-    },
-    {
-      "id": "hokkaido-police-news-2026-03-12-札幌市南区-区境にクマ出没想定_隣接する区役所や",
-      "date": "2026-03-12T07:00:00.000Z",
-      "area": "石狩・札幌",
-      "municipality": "札幌市南区",
-      "location": "札幌市南区（報道・公式発表）",
-      "lat": 42.9875,
-      "lng": 141.3531,
-      "type": "sighting",
-      "count": 1,
-      "description": "区境にクマ出没想定 隣接する区役所や警察署が机上訓練 札幌 - 北海道新聞デジタル",
-      "source": "北海道警察関連ニュース (RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tNXlha1pqeFppbGQ0dHVwSTBZbXNiaVRHMHFVYWVmSDhQc0JWOE1RemMwVEp6LTVkR2twS2lzVU5hYzRBcFpILThTaDZKMXlIcnVGMHEwY0gxdw?oc=5",
       "isApproximate": true,
       "isDemo": false
     },
